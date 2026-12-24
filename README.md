@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/signal.svg" alt="December 2026 snapshot: 8,049 total contributions since may 2022, 6,522 in the last 12 months, longest streak 116 days, current streak 3 days" width="100%" />
+  <img src="./assets/signal.svg" alt="December 2026 snapshot: 8,053 total contributions since may 2022, 6,526 in the last 12 months, longest streak 116 days, current streak 4 days" width="100%" />
 </p>
 
 <p align="center">
